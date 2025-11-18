@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/ctx_color_red"
+        android:title="Червоний" />
+    <item
+        android:id="@+id/ctx_color_green"
+        android:title="Зелений" />
+    <item
+        android:id="@+id/ctx_color_blue"
+        android:title="Синій" />
+    <item
+        android:id="@+id/ctx_color_yellow"
+        android:title="Жовтий" />
+    <item
+        android:id="@+id/ctx_color_black"
+        android:title="Чорний (Скинути)" />
+</menu>

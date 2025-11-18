@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/cam_style_bold"
+        android:title="Жирний"
+        android:icon="@android:drawable/ic_menu_edit"
+        app:showAsAction="ifRoom" />
+    <item
+        android:id="@+id/cam_style_italic"
+        android:title="Курсив" />
+    <item
+        android:id="@+id/cam_style_normal"
+        android:title="Звичайний (Скинути)" />
+    <item
+        android:id="@+id/cam_delete_item"
+        android:title="Видалити"
+        android:icon="@android:drawable/ic_menu_delete"
+        app:showAsAction="ifRoom" />
+    <item
+        android:id="@+id/cam_share_item"
+        android:title="Поділитись"
+        android:icon="@android:drawable/ic_menu_share"
+        app:showAsAction="ifRoom" />
+</menu>
